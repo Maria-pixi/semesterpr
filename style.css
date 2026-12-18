@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+:root{--ink:#18151e;--paper:#f8f7f2;--yellow:#fff58b;--lavender:#cfc2ff;--pink:#fde1dd;--purple:#6d50d9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Open Sans',Arial,sans-serif;font-size:18px;line-height:1.45}
+h1,h2,h3,.logo,nav,.button,.eyebrow,dt,dd,.course-label,footer{font-family:'Space Grotesk',Arial,sans-serif}
+h1,h2,h3,p,dl,dd{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible,video:focus-visible{outline:3px solid var(--purple);outline-offset:5px}
+.container{width:calc(100% - 128px);max-width:1312px;margin-inline:auto}
+.header{background:var(--ink);color:white}
+.header-inner{height:88px;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.logo{color:var(--yellow);font-size:30px;font-weight:600;line-height:1.1;letter-spacing:.3px}
+.logo span{display:block;font:700 12px/1.6 'Space Grotesk',Arial,sans-serif;letter-spacing:0}
+nav{display:flex;gap:clamp(24px, 4vw, 64px);margin-left:auto;margin-right:clamp(0px, 3vw, 48px);font-size:16px;font-weight:700}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 36px;border-radius:100px;font-size:16px;font-weight:700;text-align:center;line-height:1.35}
+.visit{min-height:54px;background:var(--yellow);color:var(--ink);min-width:192px}
+.visit-mobile{display:none}
+.dark{background:var(--ink);color:white;border:2px solid var(--ink)}
+.light{background:white;border:2px solid var(--ink)}
+.intro{padding-top:23px}
+.hero{background:var(--yellow);border:2px solid var(--ink);border-radius:24px;min-height:586px;display:grid;grid-template-columns:1fr 1.08fr;gap:35px;padding:18px 26px 49px 37px}
+.hero-copy{padding-top:24px}
+.eyebrow{font-size:14px;font-weight:700}
+h1{font-size:92px;line-height:.98;letter-spacing:-1.6px;margin-top:45px;margin-bottom:20px}
+.hero h2{font-size:32px;line-height:1.25;margin-bottom:18px}
+.hero-description{font-size:20px;line-height:1.4;max-width:560px}
+.hero-button{margin-top:56px;min-width:256px}
+.hero-visual{position:relative;align-self:stretch;height:514px}
+.hero-visual img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;border:2px solid var(--ink);border-radius:20px;box-shadow:17px 17px 0 var(--purple)}
+
+
+
+
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.facts div{background:white;border:2px solid var(--ink);border-radius:14px;padding:14px 20px 20px;min-height:108px}
+dt{font-size:14px;color:#514e59;margin-bottom:3px}
+dd{font-weight:600;font-size:36px;line-height:1.3}
+.learning{padding-top:110px;padding-bottom:80px}
+.section-title{font-size:58px;line-height:1.2;font-weight:700;letter-spacing:-.7px}
+.learning-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.yellow{background:var(--yellow)}.lavender{background:var(--lavender)}.pink{background:var(--pink)}.purple{background:var(--purple)}
+.course{border:2px solid var(--ink);border-radius:19px;box-shadow:4px 5px 0 var(--ink);padding:20px 26px;min-height:304px}
+.course-label{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:700;margin-bottom:22px}
+.icon{display:flex;justify-content:center;align-items:center;min-width:68px;height:48px;color:white;background:var(--ink);border-radius:10px;font:700 24px 'Space Grotesk',Arial,sans-serif}
+.icon.play{font:700 14px 'Space Grotesk',Arial,sans-serif}
+.course h3{font-size:30px;line-height:1.25;margin-bottom:8px}
+.course p{font-size:18px;line-height:1.45}
+.practice{background:var(--purple);color:white}
+.practice-inner{display:grid;grid-template-columns:.86fr 1.14fr;gap:72px;padding-block:64px 90px;min-height:578px;align-items:start}
+.practice .eyebrow{color:var(--yellow);margin-bottom:30px}
+.practice h2{font-size:52px;line-height:1.15;margin-bottom:32px}
+.practice p:not(.eyebrow){font-size:20px;line-height:1.45}
+video{width:100%;aspect-ratio:1.69;object-fit:contain;display:block;background:#000;border-radius:20px}
+.careers{padding-top:30px}
+.careers-intro{font-size:20px;color:#514e59;margin-top:16px;margin-bottom:38px}
+.jobs{padding:0;margin:0;list-style:none;display:grid;gap:8px}
+.jobs li{display:grid;grid-template-columns:44px minmax(0, 1fr) minmax(0, 1.4fr);align-items:center;gap:18px;border:1px solid var(--ink);border-radius:14px;background:white;min-height:72px;padding:10px 13px}
+.dot{width:44px;height:44px;border:2px solid var(--ink);border-radius:50%}
+.jobs h3{font-size:26px;line-height:1.2;font-weight:600}
+.jobs p{color:#514e59;font-size:18px}
+.next-step{position:relative;background:var(--yellow);border:2px solid var(--ink);border-radius:23px;margin-top:40px;margin-bottom:34px;padding:32px 38px;min-height:255px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.next-step p{font-size:20px;max-width:655px;margin-top:22px}
+.next-actions{display:flex;gap:8px}
+.next-actions .button{min-width:210px;padding-inline:24px}
+
+footer{background:var(--ink);color:white;font-size:14px}
+.footer-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between}
+footer a{color:var(--yellow);font-weight:700}
+section{scroll-margin-top:24px}
+@media(max-width:1199px){
+ .container{width:calc(100% - 64px)}
+ .header-inner{height:72px}.logo{font-size:24px}.logo span{font-size:9px}
+ nav{gap:24px;margin-right:0;font-size:14px}.visit{min-width:150px;min-height:44px;font-size:14px;padding:10px 24px}
+ .intro{padding-top:17px}.hero{min-height:420px;padding:24px 22px 22px;gap:36px;grid-template-columns:1fr 1fr;border-radius:20px}.hero-copy{padding:0}.eyebrow{font-size:12px}
+ h1{font-size:60px;line-height:1;letter-spacing:-.7px;margin-top:22px;margin-bottom:12px}.hero h2{font-size:24px;margin-bottom:12px}.hero-description{font-size:16px}.hero-button{margin-top:42px;min-width:190px;min-height:48px;font-size:14px;padding:12px 24px}
+ .hero-visual{align-self:center;height:auto;aspect-ratio:1.25}.hero-visual img{box-shadow:9px 10px 0 var(--purple);border-radius:18px}
+ .facts{gap:12px;margin-top:16px}.facts div{min-height:86px;padding:10px 14px}dt{font-size:12px}dd{font-size:28px}
+ .learning{padding-top:28px;padding-bottom:42px}.section-title{font-size:42px}.learning-grid{gap:14px;margin-top:20px}.course{padding:16px 15px;min-height:252px;border-radius:17px;box-shadow:3px 4px 0 var(--ink)}.course-label{gap:12px;font-size:11px;margin-bottom:14px}.icon{min-width:52px;height:38px;font-size:20px;border-radius:8px}.icon.play{font-size:11px}.course h3{font-size:22px}.course p{font-size:16px;line-height:1.3}
+ .practice-inner{min-height:340px;padding-block:28px 60px;gap:38px;grid-template-columns:1fr 1fr;align-items:center}.practice .eyebrow{margin-bottom:16px}.practice h2{font-size:36px;margin-bottom:20px}.practice p:not(.eyebrow){font-size:16px}video{border-radius:16px}
+ .careers{padding-top:22px}.careers-intro{font-size:16px;margin:6px 0 20px}.jobs{gap:7px}.jobs li{grid-template-columns:32px minmax(0, 1fr) minmax(0, 1.4fr);gap:12px;min-height:77px;padding:12px}.dot{width:32px;height:32px}.jobs h3{font-size:20px}.jobs p{font-size:16px;line-height:1.3}
+ .next-step{margin-top:34px;margin-bottom:26px;padding:24px 22px;min-height:210px;gap:25px;grid-template-columns:1.2fr 1fr}.next-step .section-title{font-size:38px;white-space:normal}.next-step p{font-size:16px;margin-top:10px}.next-actions .button{min-width:150px;font-size:13px;padding:12px 16px;min-height:50px}.footer-inner{min-height:66px}footer{font-size:12px}
+}
+@media(max-width:650px){
+ .container{width:calc(100% - 36px)}
+ .header-inner{height:116px;display:grid;grid-template-columns:1fr auto;grid-template-rows:66px 50px;gap:0;padding-inline:4px}.logo{font-size:30px}.logo span{font-size:12px}.visit{grid-column:2;grid-row:1;min-width:124px}.visit-desktop{display:none}.visit-mobile{display:inline}nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:8px;margin:0;font-size:14px}
+ .intro{padding-top:13px}.hero{display:flex;flex-direction:column;gap:16px;padding:20px 16px 36px;min-height:0;border-radius:18px}.eyebrow{font-size:12px}.hero .eyebrow{font-size:11px;white-space:normal}
+ h1{font-size:50px;line-height:1;letter-spacing:-.4px;margin-top:33px;margin-bottom:16px}.hero h2{font-size:24px;letter-spacing:-.4px;margin-bottom:20px}.hero-description{font-size:16px;line-height:1.45}.hero-button{margin-top:12px;min-height:50px;min-width:224px}
+ .hero-visual{align-self:auto;margin-right:9px;aspect-ratio:1.3}.hero-visual img{border-radius:14px;box-shadow:8px 11px 0 var(--purple)}
+ .facts{gap:4px;margin-top:22px}.facts div{padding:13px 10px;min-height:94px;border-radius:14px}dt{font-size:10px;margin-bottom:9px}dd{font-size:19px;font-weight:700}
+ .learning{padding-top:56px;padding-bottom:56px}.section-title{font-size:36px;letter-spacing:-.5px}.learning-grid{grid-template-columns:1fr;gap:18px;margin-top:34px}.course{padding:20px 19px;min-height:258px;box-shadow:4px 5px 0 var(--ink)}.course-label{font-size:14px;gap:17px;margin-bottom:20px}.icon{min-width:58px;height:48px;font-size:24px;border-radius:10px}.icon.play{font-size:14px}.course h3{font-size:26px;line-height:1.3;margin-bottom:10px}.course p{font-size:16px;line-height:1.4}
+ .practice-inner{display:flex;flex-direction:column;gap:24px;padding-top:46px;padding-bottom:68px;min-height:568px}.practice .eyebrow{margin-bottom:22px}.practice h2{font-size:34px;line-height:1.1;margin-bottom:22px;letter-spacing:-.3px}.practice p:not(.eyebrow){font-size:16px;line-height:1.45}video{border-radius:17px;aspect-ratio:1.69}
+ .careers{padding-top:54px}.careers-intro{margin-top:20px;margin-bottom:20px;line-height:1.5}.jobs{gap:12px}.jobs li{grid-template-columns:28px 1fr;gap:8px 12px;min-height:108px;align-content:start;padding:12px;border-radius:13px}.dot{grid-column:1;grid-row:1;width:28px;height:28px;border-width:1px}.jobs h3{grid-column:2;font-size:22px;line-height:1.2}.jobs p{grid-column:2;font-size:14px;line-height:1.45}.jobs li:nth-child(7){min-height:154px}
+ .next-step{display:block;margin-top:34px;margin-bottom:22px;min-height:276px;padding:22px 16px 36px;border-radius:18px}.next-step .section-title{font-size:34px;letter-spacing:-.7px;white-space:normal}.next-step p{font-size:16px;line-height:1.45;margin-top:10px}.next-actions{flex-direction:column;gap:6px;margin-top:8px}.next-actions .button{min-height:50px;font-size:16px}.footer-inner{min-height:110px;flex-direction:column;align-items:flex-start;justify-content:center;gap:20px;padding-inline:4px}footer{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Flexible tracks keep text, media and actions inside every screen size. */
+.hero > *, .learning-grid > *, .practice-inner > *, .jobs li > *, .next-step > *{min-width:0}
+img, video{max-width:100%}
+.jobs h3{overflow-wrap:anywhere;hyphens:auto}
+.next-step{grid-template-columns:minmax(0, 1fr) auto}
+.next-actions{flex-wrap:wrap}
+@media (min-width:651px) and (max-width:1100px){
+ .next-step{grid-template-columns:1fr}
+ .next-actions .button{flex:1}
+}
+@media (min-width:651px) and (max-width:950px){
+ .header-inner{height:auto;min-height:88px;flex-wrap:wrap;gap:16px;padding-block:16px}
+ nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap;margin:0;gap:16px 32px}
+ .hero{grid-template-columns:1fr;gap:28px;padding:28px 28px 38px}
+ .hero-visual{width:100%;aspect-ratio:16/9}
+ .hero-button{margin-top:24px}
+ .learning-grid{grid-template-columns:1fr}
+ .course{min-height:0;padding:24px}
+ .practice-inner{grid-template-columns:1fr;gap:28px;padding-block:40px}
+ .jobs h3{font-size:clamp(18px, 2.7vw, 24px)}
+}
+@media (max-width:650px){
+ nav a{display:flex;align-items:center;min-height:44px}
+ .hero-button{min-width:0;max-width:100%}
+ .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .jobs h3{font-size:clamp(18px,5.3vw,22px)}
+ .next-actions .button{min-width:0;width:100%}
+}
+@media (max-width:360px){
+ .container{width:calc(100% - 24px)}
+ nav{font-size:12px}
+ .hero{padding-inline:12px}
+ .hero h2{font-size:22px}
+ .facts div{padding-inline:6px}
+ dd{font-size:17px}
+ .next-step .section-title{font-size:30px}
+}
